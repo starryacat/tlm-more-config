@@ -1,0 +1,14 @@
+{
+  "tlm_more_config.configuration.title": "Touhou Little Maid: More Config",
+  "tlm_more_config.configuration.section.tlm_more_config-server.toml": "Broom Flight Cost",
+  "tlm_more_config.configuration.section.tlm_more_config-server.toml.title": "Broom Flight Cost",
+  "tlm_more_config.configuration.enabled": "Enable flight cost",
+  "tlm_more_config.configuration.mode": "Cost resource",
+  "tlm_more_config.configuration.mode.HUNGER": "Hunger",
+  "tlm_more_config.configuration.mode.FAVORABILITY": "Maid favorability",
+  "tlm_more_config.configuration.mode.EXPERIENCE_LEVEL": "Experience levels",
+  "tlm_more_config.configuration.amount": "Amount per payment",
+  "tlm_more_config.configuration.intervalTicks": "Payment interval (ticks)",
+  "message.tlm_more_config.flight_cost.insufficient": "Not enough resources to keep flying. The broom is paused.",
+  "message.tlm_more_config.flight_cost.resumed": "Flight cost paid. The broom is moving again."
+}

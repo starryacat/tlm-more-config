@@ -1,0 +1,14 @@
+{
+  "tlm_more_config.configuration.title": "Touhou Little Maid: 追加設定",
+  "tlm_more_config.configuration.section.tlm_more_config-server.toml": "箒の飛行コスト",
+  "tlm_more_config.configuration.section.tlm_more_config-server.toml.title": "箒の飛行コスト",
+  "tlm_more_config.configuration.enabled": "飛行コストを有効にする",
+  "tlm_more_config.configuration.mode": "消費するリソース",
+  "tlm_more_config.configuration.mode.HUNGER": "満腹度",
+  "tlm_more_config.configuration.mode.FAVORABILITY": "メイドの好感度",
+  "tlm_more_config.configuration.mode.EXPERIENCE_LEVEL": "経験値レベル",
+  "tlm_more_config.configuration.amount": "1回あたりの消費量",
+  "tlm_more_config.configuration.intervalTicks": "消費間隔（tick）",
+  "message.tlm_more_config.flight_cost.insufficient": "飛行コストが不足しています。箒を一時停止します。",
+  "message.tlm_more_config.flight_cost.resumed": "飛行コストを支払いました。箒が再び動きます。"
+}
