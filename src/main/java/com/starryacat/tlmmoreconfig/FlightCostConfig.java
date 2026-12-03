@@ -13,7 +13,7 @@ public final class FlightCostConfig {
     public static final ModConfigSpec.EnumValue<FlightCostMode> MODE = BUILDER
             .comment("Choose which resource is consumed: HUNGER, FAVORABILITY, or EXPERIENCE_LEVEL.")
             .translation(TlmMoreConfig.MOD_ID + ".configuration.mode")
-            .defineEnum("mode", FlightCostMode.HUNGER);
+            .defineEnum("mode", FlightCostMode.EXPERIENCE_LEVEL);
 
     public static final ModConfigSpec.IntValue AMOUNT = BUILDER
             .comment("Amount consumed at each payment. Units depend on mode: food points, favorability points, or experience levels.")
@@ -23,7 +23,7 @@ public final class FlightCostConfig {
     public static final ModConfigSpec.IntValue INTERVAL_TICKS = BUILDER
             .comment("Number of airborne ticks between payments. 20 ticks equal one second.")
             .translation(TlmMoreConfig.MOD_ID + ".configuration.intervalTicks")
-            .defineInRange("intervalTicks", 200, 1, 72000);
+            .defineInRange("intervalTicks", 400, 1, 72000);
 
     public static final ModConfigSpec SPEC = BUILDER.build();
 
